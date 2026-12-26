@@ -1,4 +1,4 @@
-﻿Calculator.Divisao();
+﻿Calculator.Multiplicacao();
 
 class Calculator
 {
@@ -39,5 +39,18 @@ class Calculator
     double valueTwo = double.TryParse(Console.ReadLine(), out double two) ? two : 0;
 
     Console.WriteLine($"\nO resultado da divisão é {valueOne / valueTwo}");
+  }
+
+  public static void Multiplicacao()
+  {
+    Console.Clear();
+
+    Console.Write("Primeiro valor: ");
+    double valueOne = double.TryParse(Console.ReadLine(), out double one) ? one : 0;
+
+    Console.Write("Segundo valor: ");
+    double valueTwo = double.TryParse(Console.ReadLine(), out double two) ? two : 0;
+
+    Console.WriteLine($"\nO resultado da multiplicação é {valueOne * valueTwo}");
   }
 }
