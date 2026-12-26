@@ -1,9 +1,17 @@
-﻿Console.Clear();
+﻿Calculator.Soma();
 
-Console.Write("Primeiro valor: ");
-double valueOne = double.TryParse(Console.ReadLine(), out double one) ? one : 0;
+class Calculator
+{
+  public static void Soma()
+  {
+    Console.Clear();
 
-Console.Write("Segundo valor: ");
-double valueTwo = double.TryParse(Console.ReadLine(), out double two) ? two : 0;
+    Console.Write("Primeiro valor: ");
+    double valueOne = double.TryParse(Console.ReadLine(), out double one) ? one : 0;
 
-Console.WriteLine($"\nO resultado da soma é {valueOne + valueTwo}");
+    Console.Write("Segundo valor: ");
+    double valueTwo = double.TryParse(Console.ReadLine(), out double two) ? two : 0;
+
+    Console.WriteLine($"\nO resultado da soma é {valueOne + valueTwo}");
+  }
+}
